@@ -42,4 +42,5 @@ async def update_skin_type(
     user = await users_collection.find_one({"email": email}, {"password": 0})
     user["_id"] = str(user["_id"])
 
+
     return user

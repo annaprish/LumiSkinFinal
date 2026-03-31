@@ -2,15 +2,19 @@
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
-  background: #f4e7ff; /* soft aesthetic color */
+  background: #f4e7ff;
+}
+
+#root {
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
 }
 
 .login-container {
-  width: 380px;
+  width: 100%;
+  max-width: 380px;
   background: white;
   padding: 35px 28px 45px;
   border-radius: 24px;
@@ -102,6 +106,7 @@ input:focus {
   justify-content: space-between;
   margin-bottom: 18px;
   font-size: 13px;
+  color: #555;
 }
 
 .remember-row input {

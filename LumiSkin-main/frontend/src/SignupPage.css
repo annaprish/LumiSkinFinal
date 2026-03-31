@@ -1,17 +1,19 @@
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
   background: linear-gradient(to bottom, #f4e7ff, #f1efff);
   display: flex;
   justify-content: center;
-  align-items: flex-start;
-  padding-top: 40px;
   min-height: 100vh;
 }
 
 /* MAIN CARD */
-.signup-container,
-.login-container {
+.signup-container {
   width: 380px;
   background: #ffffff;
   padding: 70px 28px 40px;
@@ -75,8 +77,12 @@ body {
   font-size: 14px;
   font-weight: 600;
   margin-bottom: 4px;
-  display: block;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* ensures perfect centering */
 }
+
 
 /* INPUT FIELDS */
 .form-section-signup input {
