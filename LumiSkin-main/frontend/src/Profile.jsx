@@ -15,7 +15,7 @@ export default function Profile() {
       try {
         const token = localStorage.getItem("token");
 
-        const res = await fetch("http://192.168.0.130:8000/api/users/me", {
+        const res = await fetch("/api/users/me", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -36,7 +36,7 @@ export default function Profile() {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://192.168.0.130:8000/api/users/skin-type", {
+      const res = await fetch("/api/users/skin-type", {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",

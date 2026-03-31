@@ -18,6 +18,7 @@ class UserInDB(BaseModel):
     email: EmailStr
     hashed_password: str
     created_at: datetime
+    updated_at: datetime
     is_active: bool = True
 
 class UserResponse(BaseModel):
@@ -25,6 +26,7 @@ class UserResponse(BaseModel):
     full_name: str
     email: EmailStr
     created_at: datetime
+    updated_at: datetime
 
 class Token(BaseModel):
     access_token: str

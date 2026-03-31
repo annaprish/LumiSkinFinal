@@ -31,6 +31,7 @@ async def signup(user: UserSignup):
         "email": user.email,
         "hashed_password": hash_password(user.password),
         "created_at": datetime.utcnow(),
+        
         "is_active": True
     }
     

@@ -89,8 +89,8 @@ export default function HomePage() {
         </button>
 
         <button className="lm-nav-item" onClick={goToProgress}>
-          <span className="lm-nav-icon">📊</span>
-          <span className="lm-nav-label">Progress</span>
+          <span className="lm-nav-icon">🧘</span>
+          <span className="lm-nav-label">Daily Care</span>
         </button>
 
         <button className="lm-nav-item" onClick={goToShop}>

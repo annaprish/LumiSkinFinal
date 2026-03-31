@@ -2,6 +2,7 @@ body {
   margin: 0;
   font-family: "Poppins", sans-serif;
   background: #f4e7ff;
+  color: #444;
 }
 
 /* Page */
@@ -184,6 +185,7 @@ hr {
   border-radius: 22px;
   padding: 18px;
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  color: #444;
 }
 
 /* Skin test title */
@@ -191,6 +193,7 @@ hr {
   margin: 0 0 6px;
   font-size: 15px;
   font-weight: 600;
+  color: #444;
 }
 
 /* Steps list */
