@@ -1,0 +1,227 @@
+/* Month Header */
+.dc-month-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+/* Arrows */
+.dc-arrow {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--purple);
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.dc-arrow:hover {
+  background: #fdeef6;
+}
+
+.dc-arrow.disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Streak Score Card */
+.dc-score-card {
+  background: linear-gradient(90deg, #ff4bb1, #7f4dff);
+  color: white;
+  padding: 10px;
+  border-radius: 18px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 14px;
+  font-size: 14px;
+  box-shadow: 0 6px 16px rgba(255, 75, 177, 0.35);
+}
+
+/* Calendar */
+.dc-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.dc-day {
+  height: 48px;
+  border-radius: 14px;
+  background: #fdeef6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.dc-day:hover {
+  background: #f8dff0;
+  transform: translateY(-2px);
+}
+
+.dc-day.active {
+  background: var(--gradient);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(255, 75, 177, 0.35);
+}
+
+/* Diary */
+.dc-textarea {
+  width: 100%;
+  height: 120px;
+  border-radius: 18px;
+  border: 1.5px solid #ddd;
+  padding: 14px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  resize: none;
+  outline: none;
+}
+
+.dc-textarea:focus {
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(255, 75, 177, 0.15);
+}
+
+/* Insights */
+.dc-insight-text {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: var(--text-main);
+}
+
+.dc-insight-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Diary Sections */
+.dc-section {
+  margin-bottom: 14px;
+}
+
+.dc-label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text-main);
+}
+
+/* Mood Row */
+.dc-mood-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dc-mood {
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dc-mood:hover {
+  transform: scale(1.2);
+}
+
+/* Tags */
+.dc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dc-tag {
+  background: #fdeef6;
+  padding: 6px 10px;
+  border-radius: 14px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dc-tag:hover {
+  background: #f8dff0;
+}
+
+/* Stars */
+.dc-stars {
+  display: flex;
+  gap: 6px;
+  font-size: 18px;
+  color: #ddd;
+  cursor: pointer;
+}
+
+.dc-star:hover {
+  color: #ff4bb1;
+}
+
+/* Insight Grid */
+.dc-insight-grid {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.dc-insight-card {
+  flex: 1;
+  background: #fdeef6;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.dc-insight-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.dc-insight-label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Progress Bar */
+.dc-progress-section {
+  margin-bottom: 16px;
+}
+
+.dc-progress-label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.dc-progress-bar {
+  height: 10px;
+  background: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.dc-progress-fill {
+  height: 100%;
+  background: var(--gradient);
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+/* Badge */
+.dc-badge {
+  background: linear-gradient(90deg, #ff4bb1, #7f4dff);
+  color: white;
+  padding: 10px;
+  border-radius: 18px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 18px rgba(255, 75, 177, 0.35);
+}
+

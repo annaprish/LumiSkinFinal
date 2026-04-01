@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Full screen center */
+.welcome-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background: linear-gradient(135deg, #e9d5ff, #fbcfe8); */
+}
+
+/* Card */
+.welcome-card {
+  background: #f3f4f6;
+  padding: 40px 30px;
+  border-radius: 25px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+.welcome-logo {
+  color: #a855f7;
+  margin-bottom: 5px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Tagline */
+.welcome-tagline {
+  color: #6b7280;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+/* Icon */
+.welcome-icon-circle {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 28px;
+  color: white;
+}
+
+/* Heading */
+.welcome-heading {
+  margin-bottom: 10px;
+}
+
+/* Description */
+.welcome-description {
+  color: #4b5563;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+.welcome-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 15px;
+  border: none;
+}
+
+/* Primary */
+.welcome-btn.primary {
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  color: white;
+}
+
+.welcome-btn.primary:hover {
+  transform: scale(1.03);
+}
+
+/* Secondary */
+.welcome-btn.secondary {
+  background: transparent;
+  border: 2px solid #ec4899;
+  color: #ec4899;
+}
+
+.welcome-btn.secondary:hover {
+  background: #ec4899;
+  color: white;
+}
